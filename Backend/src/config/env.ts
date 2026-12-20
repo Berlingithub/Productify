@@ -6,7 +6,7 @@ dotenv.config({quiet: true});
 
 export const ENV = {
     PORT: Number(process.env.PORT) || 3000,
-    DB_URL: process.env.DB_URL,
+    DATABASE_URL: process.env.DATABASE_URL,
     NODE_ENV: process.env.NODE_ENV || "development",
     FRONTEND_URL: process.env.FRONTEND_URL,
     CLERK_PUBLISHABLE_KE: process.env.CLERK_PUBLISHABLE_KE,
