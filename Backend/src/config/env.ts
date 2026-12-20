@@ -1,0 +1,15 @@
+import dotenv from "dotenv";
+
+dotenv.config({quiet: true});
+
+// OR import "dotenv/config"
+
+export const ENV = {
+    PORT: Number(process.env.PORT) || 3000,
+    DB_URL: process.env.DB_URL,
+    NODE_ENV: process.env.NODE_ENV || "development",
+    FRONTEND_URL: process.env.FRONTEND_URL,
+    CLERK_PUBLISHABLE_KE: process.env.CLERK_PUBLISHABLE_KE,
+    CLERK_SECRET_KEY: process.env.CLERK_SECRET_KEY,
+     
+};
